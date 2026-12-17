@@ -1643,4 +1643,136 @@ public class pl {
     }
   }
 
+  public static class Dispute extends ARMObject<Dispute> {
+    public String getObject() {
+      return "dispute";
+    }
+
+    public static ARMRequest select(String... args) {
+      return new ARMRequest<Dispute>(Dispute.class).select(args);
+    }
+
+    public static ARMRequest select(Object... args) {
+      return new ARMRequest<Dispute>(Dispute.class).select(args);
+    }
+
+    public static List<Dispute> create(Dispute... args) throws Exceptions.PayloadError {
+      return new ARMRequest<Dispute>(Dispute.class).create(Arrays.asList(args));
+    }
+
+    public static ARMRequest filter_by(String attr, Object val) {
+      return new ARMRequest<Dispute>(Dispute.class).filter_by(attr, val);
+    }
+
+    @SafeVarargs
+    public static ARMRequest filter_by(Map.Entry<String, Object>... attrs) {
+      return new ARMRequest<Dispute>(Dispute.class).filter_by(attrs);
+    }
+
+    public static List<Dispute> all() throws Exceptions.PayloadError {
+      return new ARMRequest<Dispute>(Dispute.class).all();
+    }
+
+    public static Dispute get(String id) throws Exceptions.PayloadError {
+      return new ARMRequest<Dispute>(Dispute.class).get(id);
+    }
+  }
+
+  public static class DisputeStage extends ARMObject<DisputeStage> {
+    public String getObject() {
+      return "dispute_stage";
+    }
+
+    public static ARMRequest select(String... args) {
+      return new ARMRequest<DisputeStage>(DisputeStage.class).select(args);
+    }
+
+    public static ARMRequest select(Object... args) {
+      return new ARMRequest<DisputeStage>(DisputeStage.class).select(args);
+    }
+
+    public static ARMRequest filter_by(String attr, Object val) {
+      return new ARMRequest<DisputeStage>(DisputeStage.class).filter_by(attr, val);
+    }
+
+    @SafeVarargs
+    public static ARMRequest filter_by(Map.Entry<String, Object>... attrs) {
+      return new ARMRequest<DisputeStage>(DisputeStage.class).filter_by(attrs);
+    }
+
+    public static List<DisputeStage> all() throws Exceptions.PayloadError {
+      return new ARMRequest<DisputeStage>(DisputeStage.class).all();
+    }
+
+    public static DisputeStage get(String id) throws Exceptions.PayloadError {
+      return new ARMRequest<DisputeStage>(DisputeStage.class).get(id);
+    }
+  }
+
+  public static class DisputeResponse extends ARMObject<DisputeResponse> {
+    public String getObject() {
+      return "dispute_response";
+    }
+
+    public static ARMRequest select(String... args) {
+      return new ARMRequest<DisputeResponse>(DisputeResponse.class).select(args);
+    }
+
+    public static ARMRequest select(Object... args) {
+      return new ARMRequest<DisputeResponse>(DisputeResponse.class).select(args);
+    }
+
+    public static List<DisputeResponse> create(DisputeResponse... args) throws Exceptions.PayloadError {
+      return new ARMRequest<DisputeResponse>(DisputeResponse.class).create(Arrays.asList(args));
+    }
+
+    public static ARMRequest filter_by(String attr, Object val) {
+      return new ARMRequest<DisputeResponse>(DisputeResponse.class).filter_by(attr, val);
+    }
+
+    @SafeVarargs
+    public static ARMRequest filter_by(Map.Entry<String, Object>... attrs) {
+      return new ARMRequest<DisputeResponse>(DisputeResponse.class).filter_by(attrs);
+    }
+
+    public static List<DisputeResponse> all() throws Exceptions.PayloadError {
+      return new ARMRequest<DisputeResponse>(DisputeResponse.class).all();
+    }
+
+    public static DisputeResponse get(String id) throws Exceptions.PayloadError {
+      return new ARMRequest<DisputeResponse>(DisputeResponse.class).get(id);
+    }
+  }
+
+  public static class DisputeAttachment extends ARMObject<DisputeAttachment> {
+    public String getObject() {
+      return "dispute_attachment";
+    }
+
+    public static ARMRequest select(String... args) {
+      return new ARMRequest<DisputeAttachment>(DisputeAttachment.class).select(args);
+    }
+
+    public static ARMRequest select(Object... args) {
+      return new ARMRequest<DisputeAttachment>(DisputeAttachment.class).select(args);
+    }
+
+    public static ARMRequest filter_by(String attr, Object val) {
+      return new ARMRequest<DisputeAttachment>(DisputeAttachment.class).filter_by(attr, val);
+    }
+
+    @SafeVarargs
+    public static ARMRequest filter_by(Map.Entry<String, Object>... attrs) {
+      return new ARMRequest<DisputeAttachment>(DisputeAttachment.class).filter_by(attrs);
+    }
+
+    public static List<DisputeAttachment> all() throws Exceptions.PayloadError {
+      return new ARMRequest<DisputeAttachment>(DisputeAttachment.class).all();
+    }
+
+    public static DisputeAttachment get(String id) throws Exceptions.PayloadError {
+      return new ARMRequest<DisputeAttachment>(DisputeAttachment.class).get(id);
+    }
+  }
+
 }
